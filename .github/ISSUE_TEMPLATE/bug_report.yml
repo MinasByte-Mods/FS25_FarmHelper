@@ -1,5 +1,5 @@
-name: Bug report
-description: Something in Farm Helper is not working as expected.
+name: Bug report / Relatar erro
+description: Something in Farm Helper is not working as expected. / Algo no Farm Helper não funciona como deveria.
 title: "[Bug]: "
 labels: ["bug"]
 body:
@@ -7,52 +7,54 @@ body:
     attributes:
       value: |
         Thanks for taking the time to report this. You can write in English or Portuguese.
+
+        Obrigado por relatar. Pode escrever em português ou em inglês.
   - type: input
     id: mod-version
     attributes:
-      label: Mod version
-      description: Shown in the mod list of the game.
+      label: Mod version / Versão do mod
+      description: Shown in the mod list of the game. / Aparece na lista de mods do jogo.
       placeholder: 1.0.0.0
     validations:
       required: true
   - type: input
     id: game-version
     attributes:
-      label: Game version
-      description: Shown at the bottom of the main menu.
+      label: Game version / Versão do jogo
+      description: Shown at the bottom of the main menu. / Aparece no rodapé do menu principal.
       placeholder: 1.x.x.x
     validations:
       required: true
   - type: input
     id: map
     attributes:
-      label: Map
-      description: The map of your savegame.
+      label: Map / Mapa
+      description: The map of your savegame. / O mapa do seu save.
       placeholder: Riverbend Springs
     validations:
       required: true
   - type: textarea
     id: what-happened
     attributes:
-      label: What happened?
-      description: Describe the problem. Screenshots help.
+      label: What happened? / O que aconteceu?
+      description: Describe the problem. Screenshots help. / Conte o problema. Prints ajudam.
     validations:
       required: true
   - type: textarea
     id: expected
     attributes:
-      label: What did you expect to happen?
+      label: What did you expect to happen? / O que você esperava que acontecesse?
     validations:
       required: true
   - type: textarea
     id: steps
     attributes:
-      label: Steps to reproduce
-      description: What should we do to see the same problem?
+      label: Steps to reproduce / Como repetir o problema
+      description: What should we do to see the same problem? / O que fazemos para ver o mesmo problema?
       placeholder: |
-        1. Open the Farm Workers tab
-        2. Hire a worker
-        3. Create a task on field 12
+        1. Open the Farm Workers tab / Abra a aba Trabalhadores
+        2. Hire a worker / Contrate um funcionário
+        3. Create a task on field 12 / Crie uma tarefa no campo 12
     validations:
       required: true
   - type: textarea
@@ -61,11 +63,13 @@ body:
       label: log.txt
       description: |
         Attach the file from `Documents\My Games\FarmingSimulator2025\log.txt`, copied right after the problem happens and before opening the game again. It can show your Windows user name inside file paths, and you can replace it before attaching.
-      placeholder: Drag and drop log.txt here.
+
+        Anexe o arquivo `Documentos\My Games\FarmingSimulator2025\log.txt`, copiado logo depois do problema e antes de abrir o jogo outra vez. Ele pode mostrar o seu nome de usuário do Windows nos caminhos, e você pode trocar antes de anexar.
+      placeholder: Drag and drop log.txt here. / Arraste o log.txt para cá.
     validations:
       required: true
   - type: textarea
     id: other-mods
     attributes:
-      label: Other active mods
-      description: List them if the problem does not happen with Farm Helper alone, or if you could not test that.
+      label: Other active mods / Outros mods ativos
+      description: List them if the problem does not happen with Farm Helper alone, or if you could not test that. / Liste se o problema não acontece só com o Farm Helper, ou se não deu para testar isso.

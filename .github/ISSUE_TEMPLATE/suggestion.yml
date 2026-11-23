@@ -1,5 +1,5 @@
-name: Suggestion
-description: An idea to improve Farm Helper.
+name: Suggestion / Sugestão
+description: An idea to improve Farm Helper. / Uma ideia para melhorar o Farm Helper.
 title: "[Suggestion]: "
 labels: ["enhancement"]
 body:
@@ -7,33 +7,35 @@ body:
     attributes:
       value: |
         Thanks for sharing your idea. You can write in English or Portuguese.
+
+        Obrigado pela ideia. Pode escrever em português ou em inglês.
   - type: dropdown
     id: area
     attributes:
-      label: Which part of the mod is this about?
+      label: Which part of the mod is this about? / De qual parte do mod é?
       options:
-        - Job Market
-        - Create Task
-        - Working hours
-        - Phone and messages
-        - Team events
-        - Performance and inspection
-        - Skills and training
-        - Payroll
-        - Monthly report
-        - Something new
+        - Job Market / Mercado de Trabalho
+        - Create Task / Criar Tarefa
+        - Working hours / Expediente
+        - Phone and messages / Celular e mensagens
+        - Team events / Eventos da equipe
+        - Performance and inspection / Desempenho e vistoria
+        - Skills and training / Especializações e treinamento
+        - Payroll / Folha de pagamento
+        - Monthly report / Fechamento mensal
+        - Something new / Algo novo
     validations:
       required: true
   - type: textarea
     id: problem
     attributes:
-      label: What would you like to do that you cannot do today?
-      description: Tell us about the situation in your game.
+      label: What would you like to do that you cannot do today? / O que você queria fazer e hoje não consegue?
+      description: Tell us about the situation in your game. / Conte a situação no seu jogo.
     validations:
       required: true
   - type: textarea
     id: idea
     attributes:
-      label: How do you imagine it working?
+      label: How do you imagine it working? / Como você imagina que funcionaria?
     validations:
       required: true
