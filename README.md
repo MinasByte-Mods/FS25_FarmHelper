@@ -1,6 +1,6 @@
 # Farm Helper
 
-[English](#english) · [Português (Brasil)](#português-brasil)
+[English](#english) · [Português (Brasil)](#português-brasil) · [Screenshots / Imagens](#screenshots--imagens)
 
 ## English
 
@@ -69,3 +69,13 @@ O Farm Helper troca os ajudantes genéricos por funcionários contratados. Cada 
 - As regras trabalhistas seguem a lei brasileira (CLT e NR31), com FGTS, INSS, 13º e férias.
 - Só um jogador.
 - Idiomas: inglês, alemão, espanhol e português do Brasil.
+
+## Screenshots / Imagens
+
+| | |
+|---|---|
+| ![Create Task](screenshots/01-create-task.png)<br>Create Task / Criar tarefa | ![Job Market](screenshots/02-job-market.png)<br>Job Market / Mercado de Trabalho |
+| ![Contract](screenshots/03-contract.png)<br>Contract / Contrato | ![Finance](screenshots/04-finance.png)<br>Finance / Financeiro |
+| ![Performance](screenshots/05-performance.png)<br>Performance / Desempenho | ![History](screenshots/06-history.png)<br>History / Histórico |
+| ![Monthly closing](screenshots/07-monthly-closing.png)<br>Monthly closing / Fechamento do mês | ![Field progress](screenshots/08-field-progress.png)<br>Progress bars in the field / Barras de progresso no campo |
+| ![Phone](screenshots/09-phone.png)<br>Phone conversation / Conversa no celular | ![Phone notification](screenshots/10-phone-notification.png)<br>New message notice / Aviso de mensagem nova |
